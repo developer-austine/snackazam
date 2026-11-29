@@ -1,2 +1,6 @@
 # ignore the .ipynb_checkpoints directory
 .ipynb_checkpoints/
+
+foodvision/.ipynb_checkpoints/
+
+data
